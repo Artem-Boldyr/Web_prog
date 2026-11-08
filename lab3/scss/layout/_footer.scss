@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.footer {
+  background-color: $color-bg-light;
+  border-top: 1px solid $color-border;
+  padding: $spacing-md;
+  text-align: center;
+  font-size: 0.9rem;
+  color: $color-text-muted;
+}

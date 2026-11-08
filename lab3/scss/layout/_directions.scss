@@ -1,0 +1,12 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.directions {
+  max-width: 1200px;
+  margin: $spacing-xl auto;
+  padding: 0 $spacing-md;
+
+  &__grid {
+    @include grid-auto-fit(220px, $spacing-md);
+  }
+}

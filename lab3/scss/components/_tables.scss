@@ -1,0 +1,67 @@
+@use 'sass:color';
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// Обгортка для горизонтального скролу на малих екранах
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: $spacing-lg;
+  -webkit-overflow-scrolling: touch;
+}
+
+// Головні стилі адаптивної таблиці
+.monitoring-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: $color-card-bg;
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.95rem;
+
+  th, td {
+    padding: $spacing-sm;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th {
+    // Використовуємо color.adjust замість застарілого darken()
+    background-color: color.adjust($color-card-bg, $lightness: -5%);
+    font-size: 0.85rem;
+    color: $color-text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  tr:not(:last-child) {
+    // Використовуємо color.adjust замість застарілого lighten()
+    border-bottom: 1px solid color.adjust($color-border, $lightness: 5%);
+  }
+
+  // Додаткова стилізація статусів та інформаційних блоків
+  .status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    &--success {
+      background-color: #d4edda;
+      color: #155724;
+    }
+
+    &--warning {
+      background-color: #fff3cd;
+      color: #856404;
+    }
+  }
+
+  small {
+    display: block;
+    color: $color-text-muted;
+    font-size: 0.8rem;
+    margin-top: 2px;
+  }
+}

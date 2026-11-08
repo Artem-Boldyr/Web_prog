@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої 3 найкращі міста світу</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Мої 3 найкращі міста світу</h1>
+        <nav>
+            <button class="nav-btn active" data-page="home">Головна</button>
+            <button class="nav-btn" data-page="kyiv">Київ</button>
+            <button class="nav-btn" data-page="tokyo">Токіо</button>
+            <button class="nav-btn" data-page="rome">Рим</button>
+            <button class="nav-btn" data-page="form">Запропонувати місто</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Головна сторінка -->
+        <section id="home" class="page-content active">
+            <h2>Ласкаво просимо до блогу!</h2>
+            <p>Цей проєкт присвячений трьом дивовижним містам світу, кожне з яких має свою унікальну історію, культуру та атмосферу.</p>
+
+            <div class="cards-container">
+                <article class="card" onclick="switchPage('kyiv')">
+                    <h3>Київ, Україна</h3>
+                    <p>Столиця з тисячолітньою історією, мальовничими пагорбами та зеленими парками на берегах Дніпра.</p>
+                </article>
+
+                <article class="card" onclick="switchPage('tokyo')">
+                    <h3>Токіо, Японія</h3>
+                    <p>Футуристичний мегаполіс, де високі технології та хмарочоси межують із давніми традиціями.</p>
+                </article>
+
+                <article class="card" onclick="switchPage('rome')">
+                    <h3>Рим, Італія</h3>
+                    <p>Вічне місто-музей просто неба з величним Колізеєм, смачною кухнею та античною спадщиною.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Київ -->
+        <section id="kyiv" class="page-content">
+            <h2>Київ, Україна</h2>
+            <div class="image-placeholder">Зображення Києва (images/kyiv.jpg)</div>
+            
+            <h3>Коротка характеристика</h3>
+            <p>Київ — одне з найстаріших міст Європи, засноване у V столітті. Наразі це сучасний культурний та освітній центр України.</p>
+
+            <h3>Чому я обрав це місто</h3>
+            <p>Київ поєднує в собі затишок старовинних вулиць Подолу, велич соборів та неймовірну енергію свободи.</p>
+
+            <h3>Цікаві факти</h3>
+            <ul>
+                <li>Станція метро «Арсенальна» — найглибша у світі (105,5 м).</li>
+                <li>Києво-Печерська лавра та Софійський собор входять до спадщини ЮНЕСКО.</li>
+                <li>Вулиця Хрещатик — одна з найкоротших (1,2 км), але найширших головних вулиць Європи.</li>
+            </ul>
+
+            <p>Особиста оцінка: <strong>10 / 10</strong></p>
+            <p><a href="https://uk.wikipedia.org/wiki/Київ" target="_blank" rel="noopener noreferrer">Докладніше на Вікіпедії</a></p>
+        </section>
+
+        <!-- Токіо -->
+        <section id="tokyo" class="page-content">
+            <h2>Токіо, Японія</h2>
+            <div class="image-placeholder">Зображення Токіо (images/tokyo.jpg)</div>
+
+            <h3>Коротка характеристика</h3>
+            <p>Токіо — найбільший мегаполіс світу за населенням, відомий своєю безпекою, чистотою та інноваціями.</p>
+
+            <h3>Чому я обрав це місто</h3>
+            <p>Він захоплює унікальним ритмом життя, яскравістю неону та контрастом між хмарочосами й спокійними храмами.</p>
+
+            <h3>Цікаві факти</h3>
+            <ul>
+                <li>Перехрестя Сібуя — найзавантаженіший пішохідний перехід у світі.</li>
+                <li>У Токіо діють тисячі автоматичних торгових автоматів із найрізноманітнішими товарами.</li>
+                <li>Найстаріший буддійський храм у Токіо — Сенсо-дзі, заснований у 645 році.</li>
+            </ul>
+
+            <p>Особиста оцінка: <strong>9.5 / 10</strong></p>
+            <p><a href="https://uk.wikipedia.org/wiki/Токіо" target="_blank" rel="noopener noreferrer">Докладніше на Вікіпедії</a></p>
+        </section>
+
+        <!-- Рим -->
+        <section id="rome" class="page-content">
+            <h2>Рим, Італія</h2>
+            <div class="image-placeholder">Зображення Рима (images/rome.jpg)</div>
+
+            <h3>Коротка характеристика</h3>
+            <p>Рим — столиця Італії з понад 2800-річною історією, колишній центр могутньої Римської імперії.</p>
+
+            <h3>Чому я обрав це місто</h3>
+            <p>Рим дарує відчуття прогулянки історією: кожен куточок міста дихає архітектурою Відродження та античності.</p>
+
+            <h3>Цікаві факти</h3>
+            <ul>
+                <li>Всередині Рима знаходиться найменша незалежна держава у світі — Ватикан.</li>
+                <li>Колізей вміщував понад 50 000 глядачів під час гладіаторських боїв.</li>
+                <li>У фонтан Треві щодня кидають близько 3 000 євро на успіх та повернення до міста.</li>
+            </ul>
+
+            <p>Особиста оцінка: <strong>9.8 / 10</strong></p>
+            <p><a href="https://uk.wikipedia.org/wiki/Рим" target="_blank" rel="noopener noreferrer">Докладніше на Вікіпедії</a></p>
+        </section>
+
+        <!-- Форма -->
+        <section id="form" class="page-content">
+            <h2>Запропонувати місто для рейтингу</h2>
+            <form id="cityForm">
+                <div class="form-group">
+                    <label for="username">Ваше ім'я:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="city_name">Назва міста:</label>
+                    <input type="text" id="city_name" name="city_name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Категорія:</label>
+                    <select id="category" name="category">
+                        <option value="history">Історичне місто</option>
+                        <option value="modern">Сучасний мегаполіс</option>
+                        <option value="resort">Курорт</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Чому варто відвідати це місто?</label>
+                    <textarea id="reason" name="reason" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Надіслати пропозицію</button>
+            </form>
+            <p id="formStatus" class="status-msg"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Блог про подорожі. Лабораторна робота №1.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

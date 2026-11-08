@@ -1,0 +1,19 @@
+@use '../abstracts/variables' as *;
+
+body {
+  font-family: $font-main;
+  color: $color-text;
+  background-color: $color-white;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  margin-bottom: $spacing-sm;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  margin-bottom: $spacing-md;
+}

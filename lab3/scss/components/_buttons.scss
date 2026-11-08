@@ -1,0 +1,19 @@
+@use '../abstracts/variables' as *;
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: $color-white;
+  background-color: $color-primary;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: $color-primary-hover;
+  }
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Акустична варта — Професійний акустичний моніторинг</title>
+  <link rel="stylesheet" href="scss/main.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__container">
+      <div class="header__logo">
+        <div class="logo-title">Акустична варта</div>
+        <div class="logo-subtitle">Тиша сьогодні — комфорт завтра</div>
+      </div>
+      <nav class="header__nav">
+        <ul>
+          <li><a href="#home">Головна</a></li>
+          <li><a href="#monitoring">Моніторинг</a></li>
+          <li><a href="#services">Послуги</a></li>
+          <li><a href="#order">Замовити</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1>Професійний акустичний моніторинг</h1>
+          <p>Вимірюємо рівень шуму. Аналізуємо дані. Допомагаємо створювати тихі та комфортні міста.</p>
+          <a href="#order" class="btn">Замовити дослідження</a>
+        </div>
+        <div class="hero__image">
+          <img src="images/hero-mic.png" alt="Мікрофон для вимірювання шуму">
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Monitoring Section -->
+    <section class="hero" id="monitoring">
+      <h2>Поточний моніторинг</h2>
+      <div class="table-wrapper">
+        <table class="monitoring-table">
+          <thead>
+            <tr>
+              <th>Об'єкт</th>
+              <th>Середній рівень</th>
+              <th>Період вимірювань</th>
+              <th>Кількість точок</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ЖК «Зелений»</strong><br><small>Київ, вул. Лісова, 12</small></td>
+              <td><strong>54 дБ</strong><br><small style="color: green;">Норма</small></td>
+              <td>08:00 – 18:00<br><small>Сьогодні</small></td>
+              <td>6<br><small>Активні датчики</small></td>
+              <td><strong>Вимірювання тривають</strong></td>
+            </tr>
+            <tr>
+              <td><strong>БЦ «Прогрес»</strong><br><small>Київ, вул. Центральна, 45</small></td>
+              <td><strong>68 дБ</strong><br><small style="color: orange;">Помірний шум</small></td>
+              <td>09:00 – 17:00<br><small>Вчора</small></td>
+              <td>4<br><small>Активні датчики</small></td>
+              <td><strong>Завершено</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Directions Section -->
+    <section class="directions" id="services">
+      <h2>Напрями роботи</h2>
+      <div class="directions__grid">
+        <article class="card">
+          <h3 class="card__title">Житлові комплекси</h3>
+          <p class="card__desc">Моніторинг шуму у дворах та на прилеглих територіях для створення затишного проживання.</p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Офісні центри</h3>
+          <p class="card__desc">Аналіз акустичного комфорту в робочих зонах для підвищення продуктивності працівників.</p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Підприємства</h3>
+          <p class="card__desc">Вимірювання та оцінка виробничого шуму на відповідність санітарно-гігієнічним нормам.</p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Масові заходи</h3>
+          <p class="card__desc">Оперативний контроль рівня шуму під час проведення концертів, фестивалів та спортивних подій.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Order / Form Section -->
+    <section class="directions" id="order">
+      <h2>Замовити вимірювання</h2>
+      <form class="order-form">
+        <div class="form-group">
+          <label for="name">Ваше ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+380..." required>
+        </div>
+        <div class="form-group">
+          <label for="object">Тип об'єкта</label>
+          <select id="object" name="object">
+            <option value="residential">Житловий комплекс</option>
+            <option value="office">Офісне приміщення</option>
+            <option value="industrial">Промзона / Підприємство</option>
+            <option value="event">Масовий захід</option>
+          </select>
+        </div>
+        <button type="submit" class="btn">Відправити заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacts">
+    <p>&copy; 2026 Акустична варта. Всі права захищені.</p>
+  </footer>
+
+</body>
+</html>

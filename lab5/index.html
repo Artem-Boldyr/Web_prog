@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Акустична варта — Лабораторна 5</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Обов'язково type="module" для підтримки ES6 імпортів -->
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Проєкт «Акустична варта»</h1>
+    <p>Система моніторингу акустичного стану міста (ООП)</p>
+  </header>
+
+  <main>
+    <section class="summary">
+      <h2>Загальна статистика</h2>
+      <p>Середній рівень шуму по місту: <strong id="avg-noise">...</strong></p>
+    </section>
+
+    <section>
+      <h2>Датчики шуму</h2>
+      <div id="sensors-container" class="grid-container"></div>
+    </section>
+  </main>
+</body>
+</html>

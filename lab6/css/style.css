@@ -1,0 +1,137 @@
+.active-sensors {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #333;
+}
+
+.section-description {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.sensor-filters {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-group label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  min-width: 200px;
+  background-color: #fff;
+}
+
+.checkbox-group {
+  flex-direction: row;
+  align-items: center;
+  padding-top: 18px;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.filter-note {
+  font-size: 12px;
+  color: #888;
+  margin: 8px 0 24px 0;
+}
+
+/* Сітка карток */
+.sensor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 16px;
+}
+
+.sensor-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-badge::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+/* Статуси */
+.status-normal { background: #e6f4ea; color: #137333; }
+.status-normal::before { background: #137333; }
+
+.status-warning { background: #fef7e0; color: #b06000; }
+.status-warning::before { background: #b06000; }
+
+.status-critical { background: #fce8e6; color: #c5221f; }
+.status-critical::before { background: #c5221f; }
+
+.card-body p {
+  margin: 6px 0;
+  color: #5f6368;
+  font-size: 14px;
+}
+
+.card-footer {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f1f3f4;
+  font-size: 15px;
+  color: #5f6368;
+}
+
+.noise-level {
+  font-weight: 700;
+  margin-left: 6px;
+}
+.noise-level.normal { color: #137333; }
+.noise-level.warning { color: #b06000; }
+.noise-level.critical { color: #c5221f; }

@@ -1,0 +1,32 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+  max-width: 1200px;
+  margin: $spacing-lg auto;
+  padding: 0 $spacing-md;
+
+  &__container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-lg;
+    align-items: center;
+
+    @include respond-to('tablet') {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  &__content {
+    p {
+      color: $color-text-muted;
+      margin-bottom: $spacing-md;
+    }
+  }
+
+  &__image img {
+    border-radius: 8px;
+    width: 100%;
+    object-fit: cover;
+  }
+}
